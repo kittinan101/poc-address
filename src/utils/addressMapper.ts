@@ -273,6 +273,6 @@ export function validateAddress(
       itemSubdistrict === normalizedSubdistrict
     );
   });
-
+  console.log('match', match);
   return !!match;
 }
